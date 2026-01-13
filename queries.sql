@@ -416,7 +416,7 @@ ORDER BY month,revenue desc;
 */
 
 -- ============================================================
--- Query 11: Top 3 Customers by Monthly Spending
+-- Query 23: Top 3 Customers by Monthly Spending
 -- What it does: Shows 3 highest-spending customers per month
 -- Step by Step:
 -- 1. DATE_FORMAT(p.payment_date, '%Y-%m') → extract month
